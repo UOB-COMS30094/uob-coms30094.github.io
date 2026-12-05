@@ -43,7 +43,7 @@ The unit provides both the classical foundations of multiagent systems and an in
 | 9 (w/c 16-Nov-2026) | Coursework |  |  |  |  | 
 | 10 (w/c 23-Nov-2026) | Coursework |  |  |  |  | 
 | 11 (w/c 30-Nov-2026) | Coursework |  |  |  |  |
-| 12 (w/c 07-Dec-2026) | Revision |  |  |  |  | 
+| 12 (w/c 07-Dec-2026) | Revision | NA MZ | [Recap Lecture] | No Lecture  | No Lab | 
 | 13 (w/c 14-Dec-2026) | Final exam |  |  |  |  | 
 
 
