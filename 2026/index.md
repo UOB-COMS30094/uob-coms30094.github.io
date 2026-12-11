@@ -43,14 +43,14 @@ The unit provides both the classical foundations of multiagent systems and an in
 | 9 (w/c 16-Nov-2026) | Coursework |  |  |  |  | 
 | 10 (w/c 23-Nov-2026) | Coursework |  |  |  |  | 
 | 11 (w/c 30-Nov-2026) | Coursework |  |  |  |  |
-| 12 (w/c 07-Dec-2026) | Revision | NA MZ | [Recap Lecture] | No Lecture  | No Lab | 
+| 12 (w/c 07-Dec-2026) | Revision | NA MZ | [**Recap and Exam Prep**](https://www.ole.bris.ac.uk/bbcswebdav/courses/COMS30094_2026_TB-1/lectures/lec14-exam-prep.pdf) [**Mock Exam 2](https://www.ole.bris.ac.uk/bbcswebdav/courses/COMS30094_2026_TB-1/exams/coms30094-MOCK-2-based-on-midterm.pdf) | No Lecture  | No Lab | 
 | 13 (w/c 14-Dec-2026) | Final exam |  |  |  |  | 
 
 
 ### Important Dates: 
 - **Midterm exam (COMS30097)**: 10 am on Tue, 27-Oct-2026 (2.11 MVB)
 - **Coursework due (COMS30097)** : 1 pm on Thursday, 03-Dec-2026
-- **Winter exam  (COMS30081)**:  hh xm on Day, dd-Mon-2026 (To be confirmed)
+- **Winter exam  (COMS30081)**:  hh xm on Friday, 18-Dec-2026
 
 ## Navigating the Course
 
